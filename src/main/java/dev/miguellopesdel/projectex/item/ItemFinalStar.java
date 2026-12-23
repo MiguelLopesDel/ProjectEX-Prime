@@ -8,6 +8,7 @@ import moze_intel.projecte.api.capabilities.item.IItemEmcHolder;
 import moze_intel.projecte.api.capabilities.item.IPedestalItem;
 import moze_intel.projecte.api.proxy.IEMCProxy;
 import moze_intel.projecte.capability.EmcHolderItemCapabilityWrapper;
+import moze_intel.projecte.capability.PedestalItemCapabilityWrapper;
 import moze_intel.projecte.gameObjs.items.ItemPE;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -41,6 +42,8 @@ public class ItemFinalStar extends ItemPE implements IItemEmcHolder, IPedestalIt
 	public ItemFinalStar(Properties properties) {
 		super(properties.stacksTo(1));
 		addItemCapability(EmcHolderItemCapabilityWrapper::new);
+		// The pedestal looks the item up by capability; implementing IPedestalItem is not enough.
+		addItemCapability(PedestalItemCapabilityWrapper::new);
 	}
 
 	@Override
