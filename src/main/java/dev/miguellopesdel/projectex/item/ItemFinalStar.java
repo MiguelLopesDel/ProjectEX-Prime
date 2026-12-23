@@ -80,7 +80,7 @@ public class ItemFinalStar extends ItemPE implements IItemEmcHolder, IPedestalIt
 			return false;
 		}
 
-		List<ItemEntity> dropped = level.getEntitiesOfClass(ItemEntity.class, new AABB(pos).inflate(0.0D, 1.0D, 0.0D));
+		List<ItemEntity> dropped = level.getEntitiesOfClass(ItemEntity.class, new AABB(pos).expandTowards(0.0D, 1.0D, 0.0D));
 
 		if (dropped.isEmpty()) {
 			return false;
