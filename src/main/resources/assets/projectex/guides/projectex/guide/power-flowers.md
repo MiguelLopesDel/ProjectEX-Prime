@@ -71,6 +71,12 @@ is `4 × 18 + 1 × 30`, or 102 EMC per second, against the 4/s of a single Basic
 The block's tooltip shows the figure for its tier, including any change a pack has made in the
 config.
 
+## The Watch of Flowing Time
+
+The watch does not speed up power flowers. This is deliberate: it would multiply the EMC they make
+for free. A pack can allow it by setting `blacklist_power_flower_from_watch` to `false` in
+`projectex-common.toml` and restarting the game or server.
+
 ## Why "Bonsai Pot"
 
 The 1.12 mod called them Power Flower Bonsai Pots and the name stuck. It is the same block.

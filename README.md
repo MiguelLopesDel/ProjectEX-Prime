@@ -15,9 +15,9 @@ Ported so far:
 - Build system: ModDevGradle legacy, Forge 47.4.10, Java 17
 - Registries: `DeferredRegister` for blocks, items, block entities and the creative tab
 - Config: `ForgeConfigSpec`, including the per-tier EMC values and the stone table whitelist,
-  whose ore dictionary entries became item tags. 1.12's `blacklist_power_flower_from_watch` is
-  gone: ProjectE reads what the Watch of Flowing Time skips from the
-  `projecte:blacklist/time_watch` tag now, and power flowers are added to it
+  whose ore dictionary entries became item tags. ProjectE reads what the Watch of Flowing Time
+  skips from the `projecte:blacklist/time_watch` tag now; power flowers are in it unless
+  `blacklist_power_flower_from_watch` is set to false
 - Collectors, relays and power flowers, all 16 tiers, generating and moving EMC through
   ProjectE's `IEmcStorage` capability
 - EMC links (energy, personal, refined, compressed refined): EMC and items both go to the

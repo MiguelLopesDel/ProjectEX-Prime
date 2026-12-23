@@ -18,10 +18,10 @@ import java.util.concurrent.CompletableFuture;
  * Keeps power flowers out of the Watch of Flowing Time.
  *
  * <p>The watch ticks nearby block entities extra times, which on a block that produces EMC on a
- * timer means free EMC. 1.12 had a config option for this; in 1.20.1 ProjectE decides what the
- * watch skips from a tag, so this adds to that tag instead. A pack that wants the watch to work on
- * power flowers after all removes them from it, and one that wants collectors and relays left alone
- * too can add those.
+ * timer means free EMC. ProjectE decides what the watch skips from a tag, so this adds to that tag.
+ * Turning {@code blacklist_power_flower_from_watch} off takes them out again, through
+ * {@link dev.miguellopesdel.projectex.PowerFlowerWatchPack}, and a pack that wants collectors and
+ * relays left alone too can add those.
  */
 public class ProjectEXBlockEntityTypeTags extends TagsProvider<BlockEntityType<?>> {
 	private static final TagKey<BlockEntityType<?>> TIME_WATCH_BLACKLIST =
